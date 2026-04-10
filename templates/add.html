@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Alumni</title>
+<style>
+body {font-family: Arial; background:#eef;}
+form {width:300px; margin:auto; margin-top:80px; background:white; padding:20px; border-radius:10px;}
+input, button {width:100%; padding:10px; margin:10px 0;}
+button {background:#007bff; color:white; border:none;}
+a {display:block; text-align:center;}
+</style>
+</head>
+<body>
+
+<form method="post">
+{% csrf_token %}
+<h2>Add Alumni</h2>
+<input type="text" name="name" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="job" placeholder="Job" required>
+<button type="submit">Submit</button>
+<a href="/">Back</a>
+</form>
+
+</body>
+</html>

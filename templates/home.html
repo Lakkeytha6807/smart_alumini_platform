@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Alumni Platform</title>
+<style>
+body {font-family: Arial; background:#f4f6f9;}
+.nav {background:#007bff; padding:15px; color:white; text-align:center;}
+.container {display:flex; flex-wrap:wrap; justify-content:center;}
+.card {background:white; width:250px; margin:15px; padding:15px; border-radius:10px; box-shadow:0 0 10px gray;}
+a.btn {display:block; width:150px; margin:20px auto; text-align:center; padding:10px; background:#28a745; color:white; text-decoration:none;}
+</style>
+</head>
+<body>
+
+<div class="nav">
+<h1>Smart Alumni Networking Platform</h1>
+</div>
+
+<h2 style="text-align:center;">Alumni List</h2>
+
+<a class="btn" href="/admin/">Add Alumni</a>
+
+<div class="container">
+{% for d in data %}
+<div class="card">
+<h3>{{ d.name }}</h3>
+<p>{{ d.email }}</p>
+<p><b>{{ d.batch }}</b></p>
+</div>
+{% empty %}
+<p style="text-align:center;">No alumni yet</p>
+{% endfor %}
+</div>
+
+</body>
+</html>
